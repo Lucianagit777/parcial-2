@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Myprimeraapp</string>
+    <string name="logoImage">Imagen Descriptiva</string>
+    <string name="txtTituloLogin">Iniciar Sesión</string>
+    <string name="etEmailLogin">Email</string>
+    <string name="etPassLogin">Password</string>
+    <string name="btnIngresar">Ingresar</string>
+    <string name="btnIrRegistro">Crear Cuenta</string>
+    <string name="txtTituloFormulario">Formulario de Datos</string>
+    <string name="etNombre">Nombre completo</string>
+    <string name="etEmail">Email</string>
+    <string name="etPass">Contraseña</string>
+    <string name="etPassConfirm">Confirmar Contraseña</string>
+    <string name="btnRegistrar">Registrar</string>
+</resources>
