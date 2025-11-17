@@ -20,7 +20,6 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        // Enlaces con los componentes del XML
         etEmailLogin = findViewById(R.id.etEmailLogin);
         etPassLogin = findViewById(R.id.etPassLogin);
         btnIngresar = findViewById(R.id.btnIngresar);
@@ -28,7 +27,6 @@ public class MainActivity extends AppCompatActivity {
 
         db = new DatabaseHelper(this);
 
-        // Acción de Ingresar
         btnIngresar.setOnClickListener(v -> {
             String email = etEmailLogin.getText().toString().trim();
             String pass = etPassLogin.getText().toString().trim();
@@ -38,11 +36,9 @@ public class MainActivity extends AppCompatActivity {
                 return;
             }
 
-            // Validar usuario en la BD
             if (db.validarUsuario(email, pass)) {
                 Toast.makeText(this, "Sesión iniciada con: " + email, Toast.LENGTH_SHORT).show();
 
-                // Si existe, ir a pantalla principal
                 Intent intent = new Intent(MainActivity.this, RegistroActivity.class);
                 intent.putExtra("email", email);
                 startActivity(intent);
@@ -53,7 +49,6 @@ public class MainActivity extends AppCompatActivity {
             }
         });
 
-        // Ir a registrar nuevo usuario
         btnIrRegistro.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, RegistroActivity.class);
             startActivity(intent);
